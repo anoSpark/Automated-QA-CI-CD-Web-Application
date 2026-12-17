@@ -7,7 +7,7 @@ stages:
 
 student_info:
   stage: info
-  script: ["echo 'Student ID: 012644552'"]
+  script: ["echo 'Student ID: redacted'"]
 
 unit_testing:
   stage: test
