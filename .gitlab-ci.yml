@@ -1,0 +1,18 @@
+#GITLAB YAML CONFIGURATION
+image: python:3.13
+
+stages:
+  - info
+  - test
+
+student_info:
+  stage: info
+  script: ["echo 'Student ID: 012644552'"]
+
+unit_testing:
+  stage: test
+  before_script: ["pip install -r requirements.txt"]
+  script: ["python manage.py test app1.tests --verbosity 2"]
+  artifacts:
+    paths: ["test-results/"]
+    expire_in: 1 week
